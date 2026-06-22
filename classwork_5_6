@@ -1,0 +1,500 @@
+Jun 11 11:11:33 kali kernel: wlan0: authenticated
+Jun 11 11:11:33 kali kernel: wlan0: associate with f2:80:cc:76:c9:e2 (try 1/3)
+Jun 11 11:11:33 kali kernel: wlan0: RX AssocResp from f2:80:cc:76:c9:e2 (capab=0x431 status=0 aid=1)
+Jun 11 11:11:33 kali kernel: wlan0: associated
+Jun 11 11:11:33 kali kernel: wlan0: Limiting TX power to 0 (-128 - 0) dBm as advertised by f2:80:cc:76:c9:e2
+Jun 11 11:11:33 kali wpa_supplicant[856]: wlan0: Associated with f2:80:cc:76:c9:e2
+Jun 11 11:11:33 kali wpa_supplicant[856]: wlan0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.6697] device (wlan0): supplicant interface state: associating -> associated
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.6697] device (p2p-dev-wlan0): supplicant management interface state: associating -> associated
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.7184] device (wlan0): supplicant interface state: associated -> 4way_handshake
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.7185] device (p2p-dev-wlan0): supplicant management interface state: associated -> 4way_handshake
+Jun 11 11:11:33 kali wpa_supplicant[856]: wlan0: WPA: Key negotiation completed with f2:80:cc:76:c9:e2 [PTK=CCMP GTK=CCMP]
+Jun 11 11:11:33 kali wpa_supplicant[856]: wlan0: CTRL-EVENT-CONNECTED - Connection to f2:80:cc:76:c9:e2 completed [id=0 id_str=]
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.8169] device (wlan0): supplicant interface state: 4way_handshake -> completed
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.8170] device (wlan0): Activation: (wifi) Stage 2 of 5 (Device Configure) successful. Connected to wireless network "Innocent's S21"
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.8170] device (p2p-dev-wlan0): supplicant management interface state: 4way_handshake -> completed
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.8197] device (wlan0): state change: config -> ip-config (reason 'none', managed-type: 'full')
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.8209] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+Jun 11 11:11:33 kali NetworkManager[710]: <info>  [1781172693.9066] dhcp4 (wlan0): state changed new lease, address=10.12.154.40, acd pending
+Jun 11 11:11:34 kali NetworkManager[710]: <info>  [1781172694.0648] dhcp4 (wlan0): state changed new lease, address=10.12.154.40
+Jun 11 11:11:34 kali NetworkManager[710]: <info>  [1781172694.0695] policy: set 'Innocent's S21' (wlan0) as default for IPv4 routing and DNS
+Jun 11 11:11:34 kali NetworkManager[710]: <info>  [1781172694.0893] device (wlan0): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+Jun 11 11:11:34 kali dbus-daemon[665]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.4' (uid=0 pid=710 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+Jun 11 11:11:34 kali systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+Jun 11 11:11:34 kali dbus-daemon[665]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+Jun 11 11:11:34 kali systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+Jun 11 11:11:34 kali NetworkManager[710]: <info>  [1781172694.1504] device (wlan0): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+Jun 11 11:11:34 kali NetworkManager[710]: <info>  [1781172694.1508] device (wlan0): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+Jun 11 11:11:34 kali NetworkManager[710]: <info>  [1781172694.1515] manager: NetworkManager state is now CONNECTED_SITE
+Jun 11 11:11:34 kali NetworkManager[710]: <info>  [1781172694.1533] device (wlan0): Activation: successful, device activated.
+Jun 11 11:11:34 kali NetworkManager[710]: <info>  [1781172694.1546] manager: NetworkManager state is now CONNECTED_GLOBAL
+Jun 11 11:11:44 kali systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Jun 11 11:14:58 kali systemd-timesyncd[408]: Contacted time server 102.205.44.16:123 (0.debian.pool.ntp.org).
+Jun 11 11:15:01 kali CRON[53444]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 11:15:01 kali CRON[53446]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 11:15:01 kali CRON[53444]: pam_unix(cron:session): session closed for user root
+Jun 11 11:17:01 kali CRON[54469]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 11:17:01 kali CRON[54471]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Jun 11 11:17:01 kali CRON[54469]: pam_unix(cron:session): session closed for user root
+Jun 11 11:21:43 kali NetworkManager[710]: <info>  [1781173303.4599] device (wlan0): ip:dhcp4: restarting
+Jun 11 11:21:43 kali NetworkManager[710]: <info>  [1781173303.4600] dhcp4 (wlan0): canceled DHCP transaction
+Jun 11 11:21:43 kali kernel: wlan0: deauthenticated from f2:80:cc:76:c9:e2 (Reason: 3=DEAUTH_LEAVING)
+Jun 11 11:21:43 kali NetworkManager[710]: <info>  [1781173303.4600] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+Jun 11 11:21:43 kali NetworkManager[710]: <info>  [1781173303.4600] dhcp4 (wlan0): state changed no lease
+Jun 11 11:21:43 kali NetworkManager[710]: <info>  [1781173303.4601] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+Jun 11 11:21:43 kali wpa_supplicant[856]: wlan0: CTRL-EVENT-DISCONNECTED bssid=f2:80:cc:76:c9:e2 reason=3
+Jun 11 11:21:43 kali NetworkManager[710]: <info>  [1781173303.5756] device (wlan0): supplicant interface state: completed -> disconnected
+Jun 11 11:21:43 kali NetworkManager[710]: <info>  [1781173303.5757] device (p2p-dev-wlan0): supplicant management interface state: completed -> disconnected
+Jun 11 11:21:43 kali NetworkManager[710]: <info>  [1781173303.6601] device (wlan0): supplicant interface state: disconnected -> scanning
+Jun 11 11:21:43 kali NetworkManager[710]: <info>  [1781173303.6602] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> scanning
+Jun 11 11:21:44 kali wpa_supplicant[856]: wlan0: SME: Trying to authenticate with f2:80:cc:76:c9:e2 (SSID='Innocent's S21' freq=2462 MHz)
+Jun 11 11:21:44 kali kernel: wlan0: authenticate with f2:80:cc:76:c9:e2 (local address=68:54:5a:83:ac:e3)
+Jun 11 11:21:44 kali NetworkManager[710]: <info>  [1781173304.6025] device (wlan0): supplicant interface state: scanning -> authenticating
+Jun 11 11:21:44 kali NetworkManager[710]: <info>  [1781173304.6026] device (p2p-dev-wlan0): supplicant management interface state: scanning -> authenticating
+Jun 11 11:21:44 kali kernel: wlan0: send auth to f2:80:cc:76:c9:e2 (try 1/3)
+Jun 11 11:21:44 kali kernel: wlan0: send auth to f2:80:cc:76:c9:e2 (try 2/3)
+Jun 11 11:21:44 kali kernel: wlan0: send auth to f2:80:cc:76:c9:e2 (try 3/3)
+Jun 11 11:21:44 kali kernel: wlan0: authentication with f2:80:cc:76:c9:e2 timed out
+Jun 11 11:21:44 kali NetworkManager[710]: <info>  [1781173304.9626] device (wlan0): supplicant interface state: authenticating -> disconnected
+Jun 11 11:21:44 kali NetworkManager[710]: <info>  [1781173304.9627] device (p2p-dev-wlan0): supplicant management interface state: authenticating -> disconnected
+Jun 11 11:21:45 kali NetworkManager[710]: <info>  [1781173305.4634] device (wlan0): supplicant interface state: disconnected -> scanning
+Jun 11 11:21:45 kali NetworkManager[710]: <info>  [1781173305.4635] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> scanning
+Jun 11 11:21:58 kali NetworkManager[710]: <info>  [1781173318.5531] dhcp4 (wlan0): state changed no lease
+Jun 11 11:21:58 kali NetworkManager[710]: <warn>  [1781173318.6370] device (wlan0): link timed out.
+Jun 11 11:21:58 kali NetworkManager[710]: <info>  [1781173318.6371] device (wlan0): state change: activated -> failed (reason 'ssid-not-found', managed-type: 'full')
+Jun 11 11:21:58 kali NetworkManager[710]: <info>  [1781173318.6613] device (wlan0): set-hw-addr: set MAC address to 8E:E2:F9:ED:94:C4 (scanning)
+Jun 11 11:21:58 kali NetworkManager[710]: <warn>  [1781173318.6659] device (wlan0): Activation: failed for connection 'Innocent's S21'
+Jun 11 11:21:58 kali NetworkManager[710]: <info>  [1781173318.6671] manager: NetworkManager state is now CONNECTED_LOCAL
+Jun 11 11:21:58 kali dbus-daemon[665]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.4' (uid=0 pid=710 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+Jun 11 11:21:58 kali wpa_supplicant[856]: wlan0: Reject scan trigger since one is already pending
+Jun 11 11:21:58 kali NetworkManager[710]: <info>  [1781173318.6693] device (wlan0): state change: failed -> disconnected (reason 'none', managed-type: 'full')
+Jun 11 11:21:58 kali systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+Jun 11 11:21:58 kali NetworkManager[710]: <info>  [1781173318.6886] dhcp4 (wlan0): canceled DHCP transaction
+Jun 11 11:21:58 kali NetworkManager[710]: <info>  [1781173318.6886] dhcp4 (wlan0): state changed no lease
+Jun 11 11:21:58 kali dbus-daemon[665]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+Jun 11 11:21:58 kali systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+Jun 11 11:22:00 kali NetworkManager[710]: <info>  [1781173320.6318] device (wlan0): supplicant interface state: scanning -> disconnected
+Jun 11 11:22:00 kali NetworkManager[710]: <info>  [1781173320.6318] device (p2p-dev-wlan0): supplicant management interface state: scanning -> disconnected
+Jun 11 11:22:08 kali systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Jun 11 11:25:01 kali CRON[58427]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 11:25:01 kali CRON[58429]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 11:25:01 kali CRON[58427]: pam_unix(cron:session): session closed for user root
+Jun 11 11:28:51 kali NetworkManager[710]: <info>  [1781173731.6139] device (wlan0): set-hw-addr: set MAC address to AA:98:B8:39:AC:D5 (scanning)
+Jun 11 11:28:51 kali NetworkManager[710]: <info>  [1781173731.6204] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 11:28:51 kali NetworkManager[710]: <info>  [1781173731.6205] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 11:35:01 kali CRON[63342]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 11:35:01 kali CRON[63344]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 11:35:01 kali CRON[63342]: pam_unix(cron:session): session closed for user root
+Jun 11 11:35:43 kali NetworkManager[710]: <info>  [1781174143.6179] device (wlan0): set-hw-addr: set MAC address to 16:53:ED:54:D5:13 (scanning)
+Jun 11 11:35:43 kali NetworkManager[710]: <info>  [1781174143.6227] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 11:35:43 kali NetworkManager[710]: <info>  [1781174143.6228] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 11:35:43 kali NetworkManager[710]: <info>  [1781174143.6233] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 11:35:43 kali NetworkManager[710]: <info>  [1781174143.6234] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 11:39:01 kali CRON[65298]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 11:39:01 kali CRON[65300]: (root) CMD (  [ -x /usr/lib/php/sessionclean ] && if [ ! -d /run/systemd/system ]; then /usr/lib/php/sessionclean; fi)
+Jun 11 11:39:01 kali CRON[65298]: pam_unix(cron:session): session closed for user root
+Jun 11 11:39:35 kali systemd[1]: Starting phpsessionclean.service - Clean php session files...
+Jun 11 11:39:35 kali systemd[1]: phpsessionclean.service: Deactivated successfully.
+Jun 11 11:39:35 kali systemd[1]: Finished phpsessionclean.service - Clean php session files.
+Jun 11 11:40:18 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Activating via systemd: service name='org.xfce.Xfconf' unit='xfconfd.service' requested by ':1.134' (uid=1000 pid=65964 comm="/usr/libexec/xfce4-screensaver-dialog --monitor=0" label="unconfined")
+Jun 11 11:40:18 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Successfully activated service 'org.xfce.Xfconf'
+Jun 11 11:40:18 kali systemd[1465]: Starting xfconfd.service - Xfce configuration service...
+Jun 11 11:40:18 kali systemd[1465]: Started xfconfd.service - Xfce configuration service.
+Jun 11 11:40:25 kali xfce4-screensaver-dialog[65964]: gkr-pam: unlocked login keyring
+Jun 11 11:40:25 kali xfce4-screensaver-dialog[66190]: pam_unix(xfce4-screensaver:account): setuid failed: Operation not permitted
+Jun 11 11:40:34 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Activating via systemd: service name='org.freedesktop.thumbnails.Thumbnailer1' unit='tumblerd.service' requested by ':1.29' (uid=1000 pid=1693 comm="Thunar --daemon" label="unconfined")
+Jun 11 11:40:34 kali systemd[1465]: Starting tumblerd.service - Thumbnailing service...
+Jun 11 11:40:34 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Successfully activated service 'org.freedesktop.thumbnails.Thumbnailer1'
+Jun 11 11:40:34 kali systemd[1465]: Started tumblerd.service - Thumbnailing service.
+Jun 11 11:42:00 kali dbus-daemon[665]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.156' (uid=1000 pid=70958 comm="/usr/bin/engrampa /home/chigo/LABS/week3/classwork" label="unconfined")
+Jun 11 11:42:01 kali systemd[1]: Starting systemd-hostnamed.service - Hostname Service...
+Jun 11 11:42:01 kali systemd[1]: Started systemd-hostnamed.service - Hostname Service.
+Jun 11 11:42:01 kali dbus-daemon[665]: [system] Successfully activated service 'org.freedesktop.hostname1'
+Jun 11 11:42:01 kali dbus-daemon[665]: [system] Activating via systemd: service name='org.freedesktop.Avahi' unit='dbus-org.freedesktop.Avahi.service' requested by ':1.159' (uid=1000 pid=75595 comm="/usr/libexec/gvfsd-dnssd --spawner :1.24 /org/gtk/" label="unconfined")
+Jun 11 11:42:01 kali dbus-daemon[665]: [system] Activation via systemd failed for unit 'dbus-org.freedesktop.Avahi.service': Unit dbus-org.freedesktop.Avahi.service not found.
+Jun 11 11:42:01 kali gvfsd-wsdd[75611]: Failed to spawn the wsdd daemon: Failed to execute child process “wsdd” (No such file or directory)
+Jun 11 11:42:01 kali gvfsd-network[75579]: Couldn't create directory monitor on wsdd:///. Error: Automount failed: Failed to spawn the underlying wsdd daemon.
+Jun 11 11:42:31 kali systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Jun 11 11:42:34 kali NetworkManager[710]: <info>  [1781174554.5768] device (wlan0): set-hw-addr: set MAC address to 6E:D0:3B:50:ED:3C (scanning)
+Jun 11 11:42:34 kali NetworkManager[710]: <info>  [1781174554.5822] device (wlan0): supplicant interface state: inactive -> disconnected
+Jun 11 11:42:34 kali NetworkManager[710]: <info>  [1781174554.5823] device (p2p-dev-wlan0): supplicant management interface state: inactive -> disconnected
+Jun 11 11:42:34 kali NetworkManager[710]: <info>  [1781174554.5831] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 11:42:34 kali NetworkManager[710]: <info>  [1781174554.5832] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 11:45:01 kali CRON[81893]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 11:45:01 kali CRON[81895]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 11:45:01 kali CRON[81893]: pam_unix(cron:session): session closed for user root
+Jun 11 11:49:25 kali NetworkManager[710]: <info>  [1781174965.6691] device (wlan0): set-hw-addr: set MAC address to 9A:0E:75:70:CA:27 (scanning)
+Jun 11 11:49:25 kali NetworkManager[710]: <info>  [1781174965.6747] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 11:49:25 kali NetworkManager[710]: <info>  [1781174965.6748] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 11:49:25 kali NetworkManager[710]: <info>  [1781174965.6761] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 11:49:25 kali NetworkManager[710]: <info>  [1781174965.6761] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 11:53:35 kali systemd[1]: Starting apt-daily.service - Daily apt download activities...
+Jun 11 11:53:35 kali systemd[1]: apt-daily.service: Deactivated successfully.
+Jun 11 11:53:35 kali systemd[1]: Finished apt-daily.service - Daily apt download activities.
+Jun 11 11:54:43 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Activating via systemd: service name='org.xfce.Xfconf' unit='xfconfd.service' requested by ':1.173' (uid=1000 pid=86747 comm="xfce4-power-manager-settings -d /org/freedesktop/U" label="unconfined")
+Jun 11 11:54:43 kali systemd[1465]: Starting xfconfd.service - Xfce configuration service...
+Jun 11 11:54:43 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Successfully activated service 'org.xfce.Xfconf'
+Jun 11 11:54:43 kali systemd[1465]: Started xfconfd.service - Xfce configuration service.
+Jun 11 11:55:01 kali CRON[87517]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 11:55:01 kali CRON[87519]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 11:55:01 kali CRON[87517]: pam_unix(cron:session): session closed for user root
+Jun 11 11:55:07 kali systemd[1]: Starting apt-daily.service - Daily apt download activities...
+Jun 11 11:55:07 kali systemd[1]: apt-daily.service: Deactivated successfully.
+Jun 11 11:55:07 kali systemd[1]: Finished apt-daily.service - Daily apt download activities.
+Jun 11 11:56:16 kali NetworkManager[710]: <info>  [1781175376.6338] device (wlan0): set-hw-addr: set MAC address to 86:8B:C6:29:40:93 (scanning)
+Jun 11 11:56:16 kali NetworkManager[710]: <info>  [1781175376.6393] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 11:56:16 kali NetworkManager[710]: <info>  [1781175376.6393] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 11:56:16 kali NetworkManager[710]: <info>  [1781175376.6400] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 11:56:16 kali NetworkManager[710]: <info>  [1781175376.6400] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 12:03:09 kali NetworkManager[710]: <info>  [1781175789.6733] device (wlan0): set-hw-addr: set MAC address to 3E:C8:EE:61:41:C5 (scanning)
+Jun 11 12:03:09 kali NetworkManager[710]: <info>  [1781175789.7060] device (wlan0): supplicant interface state: inactive -> disconnected
+Jun 11 12:03:09 kali NetworkManager[710]: <info>  [1781175789.7061] device (p2p-dev-wlan0): supplicant management interface state: inactive -> disconnected
+Jun 11 12:03:09 kali NetworkManager[710]: <info>  [1781175789.7118] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 12:03:09 kali NetworkManager[710]: <info>  [1781175789.7119] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 12:05:01 kali CRON[92651]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 12:05:01 kali CRON[92653]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 12:05:01 kali CRON[92651]: pam_unix(cron:session): session closed for user root
+Jun 11 12:07:01 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Activating via systemd: service name='org.xfce.Xfconf' unit='xfconfd.service' requested by ':1.175' (uid=1000 pid=93668 comm="/usr/libexec/xfce4-screensaver-dialog --monitor=0" label="unconfined")
+Jun 11 12:07:01 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Successfully activated service 'org.xfce.Xfconf'
+Jun 11 12:07:01 kali systemd[1465]: Starting xfconfd.service - Xfce configuration service...
+Jun 11 12:07:01 kali systemd[1465]: Started xfconfd.service - Xfce configuration service.
+Jun 11 12:08:03 kali xfce4-screensaver-dialog[93668]: pam_unix(xfce4-screensaver:auth): conversation failed
+Jun 11 12:08:03 kali xfce4-screensaver-dialog[93668]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [chigo]
+Jun 11 12:09:01 kali CRON[94818]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 12:09:01 kali CRON[94820]: (root) CMD (  [ -x /usr/lib/php/sessionclean ] && if [ ! -d /run/systemd/system ]; then /usr/lib/php/sessionclean; fi)
+Jun 11 12:09:01 kali CRON[94818]: pam_unix(cron:session): session closed for user root
+Jun 11 12:09:12 kali systemd[1]: Starting phpsessionclean.service - Clean php session files...
+Jun 11 12:09:12 kali systemd[1]: phpsessionclean.service: Deactivated successfully.
+Jun 11 12:09:12 kali systemd[1]: Finished phpsessionclean.service - Clean php session files.
+Jun 11 12:10:00 kali NetworkManager[710]: <info>  [1781176200.6642] device (wlan0): set-hw-addr: set MAC address to 0A:8D:F8:B4:29:D7 (scanning)
+Jun 11 12:10:00 kali NetworkManager[710]: <info>  [1781176200.6715] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 12:10:00 kali NetworkManager[710]: <info>  [1781176200.6716] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 12:10:00 kali NetworkManager[710]: <info>  [1781176200.6730] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 12:10:00 kali NetworkManager[710]: <info>  [1781176200.6730] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 12:12:02 kali pkexec[96332]: pam_unix(polkit-1:session): session opened for user root(uid=0) by chigo(uid=1000)
+Jun 11 12:12:02 kali pkexec[96332]: chigo: Executing command [USER=root] [TTY=unknown] [CWD=/home/chigo] [COMMAND=/usr/sbin/xfpm-power-backlight-helper --set-brightness 24000]
+Jun 11 12:15:01 kali CRON[97804]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 12:15:01 kali CRON[97806]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 12:15:01 kali CRON[97804]: pam_unix(cron:session): session closed for user root
+Jun 11 12:16:53 kali NetworkManager[710]: <info>  [1781176613.5730] device (wlan0): set-hw-addr: set MAC address to 92:13:7A:DB:45:DB (scanning)
+Jun 11 12:16:53 kali NetworkManager[710]: <info>  [1781176613.5787] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 12:16:53 kali NetworkManager[710]: <info>  [1781176613.5788] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 12:16:53 kali NetworkManager[710]: <info>  [1781176613.5800] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 12:16:53 kali NetworkManager[710]: <info>  [1781176613.5800] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 12:17:01 kali CRON[98774]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 12:17:01 kali CRON[98776]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Jun 11 12:17:01 kali CRON[98774]: pam_unix(cron:session): session closed for user root
+Jun 11 12:20:24 kali pkexec[100429]: pam_unix(polkit-1:session): session opened for user root(uid=0) by chigo(uid=1000)
+Jun 11 12:20:24 kali pkexec[100429]: chigo: Executing command [USER=root] [TTY=unknown] [CWD=/home/chigo] [COMMAND=/usr/sbin/xfpm-power-backlight-helper --set-brightness 108000]
+Jun 11 12:23:45 kali NetworkManager[710]: <info>  [1781177025.6735] device (wlan0): set-hw-addr: set MAC address to 16:DE:3E:4B:C1:1D (scanning)
+Jun 11 12:23:45 kali NetworkManager[710]: <info>  [1781177025.7095] device (wlan0): supplicant interface state: inactive -> disconnected
+Jun 11 12:23:45 kali NetworkManager[710]: <info>  [1781177025.7096] device (p2p-dev-wlan0): supplicant management interface state: inactive -> disconnected
+Jun 11 12:23:45 kali NetworkManager[710]: <info>  [1781177025.7151] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 12:23:45 kali NetworkManager[710]: <info>  [1781177025.7152] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 12:25:01 kali CRON[102689]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 12:25:01 kali CRON[102691]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 12:25:01 kali CRON[102689]: pam_unix(cron:session): session closed for user root
+Jun 11 12:25:24 kali pkexec[102879]: pam_unix(polkit-1:session): session opened for user root(uid=0) by chigo(uid=1000)
+Jun 11 12:25:24 kali pkexec[102879]: chigo: Executing command [USER=root] [TTY=unknown] [CWD=/home/chigo] [COMMAND=/usr/sbin/xfpm-power-backlight-helper --set-brightness 24000]
+Jun 11 12:27:40 kali pkexec[103996]: pam_unix(polkit-1:session): session opened for user root(uid=0) by chigo(uid=1000)
+Jun 11 12:27:40 kali pkexec[103996]: chigo: Executing command [USER=root] [TTY=unknown] [CWD=/home/chigo] [COMMAND=/usr/sbin/xfpm-power-backlight-helper --set-brightness 108000]
+Jun 11 12:30:37 kali NetworkManager[710]: <info>  [1781177437.6740] device (wlan0): set-hw-addr: set MAC address to B6:D8:79:8C:89:32 (scanning)
+Jun 11 12:30:37 kali NetworkManager[710]: <info>  [1781177437.6806] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 12:30:37 kali NetworkManager[710]: <info>  [1781177437.6806] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 12:30:37 kali NetworkManager[710]: <info>  [1781177437.6821] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 12:30:37 kali NetworkManager[710]: <info>  [1781177437.6822] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 12:34:51 kali pkexec[107500]: pam_unix(polkit-1:session): session opened for user root(uid=0) by chigo(uid=1000)
+Jun 11 12:34:51 kali pkexec[107500]: chigo: Executing command [USER=root] [TTY=unknown] [CWD=/home/chigo] [COMMAND=/usr/sbin/xfpm-power-backlight-helper --set-brightness 24000]
+Jun 11 12:35:01 kali CRON[107588]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 12:35:01 kali CRON[107590]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 12:35:01 kali CRON[107588]: pam_unix(cron:session): session closed for user root
+Jun 11 12:37:30 kali NetworkManager[710]: <info>  [1781177850.5908] device (wlan0): set-hw-addr: set MAC address to 46:A6:BA:91:63:55 (scanning)
+Jun 11 12:37:30 kali NetworkManager[710]: <info>  [1781177850.6169] device (wlan0): supplicant interface state: inactive -> disconnected
+Jun 11 12:37:30 kali NetworkManager[710]: <info>  [1781177850.6169] device (p2p-dev-wlan0): supplicant management interface state: inactive -> disconnected
+Jun 11 12:37:30 kali NetworkManager[710]: <info>  [1781177850.6220] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 12:37:30 kali NetworkManager[710]: <info>  [1781177850.6220] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 12:39:01 kali CRON[109545]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 12:39:01 kali CRON[109547]: (root) CMD (  [ -x /usr/lib/php/sessionclean ] && if [ ! -d /run/systemd/system ]; then /usr/lib/php/sessionclean; fi)
+Jun 11 12:39:01 kali CRON[109545]: pam_unix(cron:session): session closed for user root
+Jun 11 12:39:32 kali systemd[1]: Starting phpsessionclean.service - Clean php session files...
+Jun 11 12:39:32 kali systemd[1]: phpsessionclean.service: Deactivated successfully.
+Jun 11 12:39:32 kali systemd[1]: Finished phpsessionclean.service - Clean php session files.
+Jun 11 12:41:05 kali pkexec[110594]: pam_unix(polkit-1:session): session opened for user root(uid=0) by chigo(uid=1000)
+Jun 11 12:41:05 kali pkexec[110594]: chigo: Executing command [USER=root] [TTY=unknown] [CWD=/home/chigo] [COMMAND=/usr/sbin/xfpm-power-backlight-helper --set-brightness 108000]
+Jun 11 12:41:05 kali systemd[1465]: Starting xfconfd.service - Xfce configuration service...
+Jun 11 12:41:05 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Activating via systemd: service name='org.xfce.Xfconf' unit='xfconfd.service' requested by ':1.179' (uid=1000 pid=110595 comm="/usr/libexec/xfce4-screensaver-dialog --monitor=0" label="unconfined")
+Jun 11 12:41:05 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Successfully activated service 'org.xfce.Xfconf'
+Jun 11 12:41:05 kali systemd[1465]: Started xfconfd.service - Xfce configuration service.
+Jun 11 12:42:07 kali xfce4-screensaver-dialog[110595]: pam_unix(xfce4-screensaver:auth): conversation failed
+Jun 11 12:42:07 kali xfce4-screensaver-dialog[110595]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [chigo]
+Jun 11 12:44:22 kali NetworkManager[710]: <info>  [1781178262.6737] device (wlan0): set-hw-addr: set MAC address to AE:C6:1D:3B:21:B4 (scanning)
+Jun 11 12:44:22 kali NetworkManager[710]: <info>  [1781178262.6900] device (wlan0): supplicant interface state: inactive -> disconnected
+Jun 11 12:44:22 kali NetworkManager[710]: <info>  [1781178262.6901] device (p2p-dev-wlan0): supplicant management interface state: inactive -> disconnected
+Jun 11 12:44:22 kali NetworkManager[710]: <info>  [1781178262.6957] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 12:44:22 kali NetworkManager[710]: <info>  [1781178262.6958] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 12:45:01 kali CRON[112688]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 12:45:01 kali CRON[112690]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 12:45:01 kali CRON[112688]: pam_unix(cron:session): session closed for user root
+Jun 11 12:46:06 kali xfce4-screensaver-dialog[112716]: pam_unix(xfce4-screensaver:auth): conversation failed
+Jun 11 12:46:06 kali xfce4-screensaver-dialog[112716]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [chigo]
+Jun 11 12:47:17 kali xfce4-screensaver-dialog[113447]: pam_unix(xfce4-screensaver:auth): conversation failed
+Jun 11 12:47:17 kali xfce4-screensaver-dialog[113447]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [chigo]
+Jun 11 12:49:33 kali xfce4-screensaver-dialog[114712]: pam_unix(xfce4-screensaver:auth): conversation failed
+Jun 11 12:49:33 kali xfce4-screensaver-dialog[114712]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [chigo]
+Jun 11 12:51:13 kali NetworkManager[710]: <info>  [1781178673.5729] device (wlan0): set-hw-addr: set MAC address to 82:CF:20:94:A0:59 (scanning)
+Jun 11 12:51:13 kali NetworkManager[710]: <info>  [1781178673.5799] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 12:51:13 kali NetworkManager[710]: <info>  [1781178673.5800] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 12:51:13 kali NetworkManager[710]: <info>  [1781178673.5813] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 12:51:13 kali NetworkManager[710]: <info>  [1781178673.5814] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 12:52:21 kali xfce4-screensaver-dialog[116239]: pam_unix(xfce4-screensaver:auth): conversation failed
+Jun 11 12:52:21 kali xfce4-screensaver-dialog[116239]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [chigo]
+Jun 11 12:55:01 kali CRON[118216]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 12:55:01 kali CRON[118218]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 12:55:01 kali CRON[118216]: pam_unix(cron:session): session closed for user root
+Jun 11 12:57:07 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Activating via systemd: service name='org.xfce.Xfconf' unit='xfconfd.service' requested by ':1.195' (uid=1000 pid=119245 comm="/usr/libexec/xfce4-screensaver-dialog --monitor=0" label="unconfined")
+Jun 11 12:57:07 kali systemd[1465]: Starting xfconfd.service - Xfce configuration service...
+Jun 11 12:57:07 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Successfully activated service 'org.xfce.Xfconf'
+Jun 11 12:57:07 kali systemd[1465]: Started xfconfd.service - Xfce configuration service.
+Jun 11 12:57:44 kali xfce4-screensaver-dialog[119245]: pam_unix(xfce4-screensaver:auth): conversation failed
+Jun 11 12:57:44 kali xfce4-screensaver-dialog[119245]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [chigo]
+Jun 11 12:58:04 kali NetworkManager[710]: <info>  [1781179084.6148] device (wlan0): set-hw-addr: set MAC address to 82:A2:90:86:FB:17 (scanning)
+Jun 11 12:58:04 kali NetworkManager[710]: <info>  [1781179084.6208] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 12:58:04 kali NetworkManager[710]: <info>  [1781179084.6209] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 12:58:04 kali NetworkManager[710]: <info>  [1781179084.6221] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 12:58:04 kali NetworkManager[710]: <info>  [1781179084.6221] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 12:58:47 kali xfce4-screensaver-dialog[119713]: pam_unix(xfce4-screensaver:auth): conversation failed
+Jun 11 12:58:47 kali xfce4-screensaver-dialog[119713]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [chigo]
+Jun 11 13:02:45 kali pkexec[122325]: pam_unix(polkit-1:session): session opened for user root(uid=0) by chigo(uid=1000)
+Jun 11 13:02:45 kali pkexec[122325]: chigo: Executing command [USER=root] [TTY=unknown] [CWD=/home/chigo] [COMMAND=/usr/sbin/xfpm-power-backlight-helper --set-brightness 24000]
+Jun 11 13:04:34 kali pkexec[123215]: pam_unix(polkit-1:session): session opened for user root(uid=0) by chigo(uid=1000)
+Jun 11 13:04:34 kali pkexec[123215]: chigo: Executing command [USER=root] [TTY=unknown] [CWD=/home/chigo] [COMMAND=/usr/sbin/xfpm-power-backlight-helper --set-brightness 108000]
+Jun 11 13:04:56 kali NetworkManager[710]: <info>  [1781179496.6729] device (wlan0): set-hw-addr: set MAC address to 86:0C:96:D5:24:29 (scanning)
+Jun 11 13:04:56 kali NetworkManager[710]: <info>  [1781179496.6789] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 13:04:56 kali NetworkManager[710]: <info>  [1781179496.6790] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 13:04:56 kali NetworkManager[710]: <info>  [1781179496.6804] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 13:04:56 kali NetworkManager[710]: <info>  [1781179496.6805] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 13:05:01 kali CRON[123443]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 13:05:01 kali CRON[123445]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 13:05:01 kali CRON[123443]: pam_unix(cron:session): session closed for user root
+Jun 11 13:05:11 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Activating via systemd: service name='org.xfce.Xfconf' unit='xfconfd.service' requested by ':1.202' (uid=1000 pid=123527 comm="/usr/libexec/xfce4-screensaver-dialog --monitor=0" label="unconfined")
+Jun 11 13:05:11 kali systemd[1465]: Starting xfconfd.service - Xfce configuration service...
+Jun 11 13:05:11 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Successfully activated service 'org.xfce.Xfconf'
+Jun 11 13:05:11 kali systemd[1465]: Started xfconfd.service - Xfce configuration service.
+Jun 11 13:06:14 kali xfce4-screensaver-dialog[123527]: pam_unix(xfce4-screensaver:auth): conversation failed
+Jun 11 13:06:14 kali xfce4-screensaver-dialog[123527]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [chigo]
+Jun 11 13:09:01 kali CRON[125570]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 13:09:01 kali CRON[125572]: (root) CMD (  [ -x /usr/lib/php/sessionclean ] && if [ ! -d /run/systemd/system ]; then /usr/lib/php/sessionclean; fi)
+Jun 11 13:09:01 kali CRON[125570]: pam_unix(cron:session): session closed for user root
+Jun 11 13:09:35 kali systemd[1]: Starting phpsessionclean.service - Clean php session files...
+Jun 11 13:09:35 kali systemd[1]: phpsessionclean.service: Deactivated successfully.
+Jun 11 13:09:35 kali systemd[1]: Finished phpsessionclean.service - Clean php session files.
+Jun 11 13:10:13 kali xfce4-screensaver-dialog[126081]: gkr-pam: unlocked login keyring
+Jun 11 13:10:13 kali xfce4-screensaver-dialog[126350]: pam_unix(xfce4-screensaver:account): setuid failed: Operation not permitted
+Jun 11 13:10:21 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Activating via systemd: service name='org.freedesktop.thumbnails.Thumbnailer1' unit='tumblerd.service' requested by ':1.29' (uid=1000 pid=1693 comm="Thunar --daemon" label="unconfined")
+Jun 11 13:10:21 kali systemd[1465]: Starting tumblerd.service - Thumbnailing service...
+Jun 11 13:10:21 kali dbus-daemon[1504]: [session uid=1000 pid=1504 pidfd=5] Successfully activated service 'org.freedesktop.thumbnails.Thumbnailer1'
+Jun 11 13:10:21 kali systemd[1465]: Started tumblerd.service - Thumbnailing service.
+Jun 11 13:10:47 kali systemd-logind[672]: The system will hybrid sleep now!
+Jun 11 13:10:47 kali rtkit-daemon[960]: Demoting known real-time threads.
+Jun 11 13:10:47 kali rtkit-daemon[960]: Successfully demoted thread 17734 of process 6492.
+Jun 11 13:10:47 kali NetworkManager[710]: <info>  [1781179847.7176] manager: sleep: sleep requested (sleeping: no  enabled: yes)
+Jun 11 13:10:47 kali ModemManager[752]: <msg> [sleep-monitor-systemd] system is about to suspend
+Jun 11 13:10:47 kali NetworkManager[710]: <info>  [1781179847.7179] device (wlan0): state change: disconnected -> unmanaged (reason 'unmanaged-nm-disabled', managed-type: 'full')
+Jun 11 13:10:47 kali ModemManager[752]: <msg> [sleep-monitor-systemd] ready to sleep; dropping inhibitor
+Jun 11 13:10:47 kali rtkit-daemon[960]: Successfully demoted thread 6747 of process 6038.
+Jun 11 13:10:47 kali rtkit-daemon[960]: Successfully demoted thread 6220 of process 6038.
+Jun 11 13:10:47 kali rtkit-daemon[960]: Successfully demoted thread 1535 of process 1514.
+Jun 11 13:10:47 kali rtkit-daemon[960]: Successfully demoted thread 1514 of process 1514.
+Jun 11 13:10:47 kali rtkit-daemon[960]: Successfully demoted thread 1546 of process 1509.
+Jun 11 13:10:47 kali rtkit-daemon[960]: Successfully demoted thread 1509 of process 1509.
+Jun 11 13:10:47 kali rtkit-daemon[960]: Successfully demoted thread 1517 of process 1505.
+Jun 11 13:10:47 kali rtkit-daemon[960]: Successfully demoted thread 1505 of process 1505.
+Jun 11 13:10:47 kali rtkit-daemon[960]: Demoted 9 threads.
+Jun 11 13:10:47 kali NetworkManager[710]: <info>  [1781179847.7322] device (wlan0): set-hw-addr: reset MAC address to 68:54:5A:83:AC:E3 (unmanage)
+Jun 11 13:10:47 kali wpa_supplicant[856]: p2p-dev-wlan0: CTRL-EVENT-DSCP-POLICY clear_all
+Jun 11 13:10:47 kali wpa_supplicant[856]: p2p-dev-wlan0: CTRL-EVENT-DSCP-POLICY clear_all
+Jun 11 13:10:47 kali wpa_supplicant[856]: nl80211: deinit ifname=p2p-dev-wlan0 disabled_11b_rates=0
+Jun 11 13:10:47 kali NetworkManager[710]: <info>  [1781179847.7402] device (p2p-dev-wlan0): state change: disconnected -> unmanaged (reason 'unmanaged-nm-disabled', managed-type: 'full')
+Jun 11 13:10:47 kali NetworkManager[710]: <info>  [1781179847.7404] manager: NetworkManager state is now DISABLED (ASLEEP)
+Jun 11 13:10:47 kali systemd[1]: Reached target sleep.target - Sleep.
+Jun 11 13:10:47 kali systemd[1]: Starting systemd-hybrid-sleep.service - System Hybrid Suspend+Hibernate...
+Jun 11 13:10:47 kali systemd[1]: session-2.scope: Unit now frozen-by-parent.
+Jun 11 13:10:47 kali systemd[1]: user@1000.service: Unit now frozen-by-parent.
+Jun 11 13:10:47 kali systemd[1]: user-1000.slice: Unit now frozen-by-parent.
+Jun 11 13:10:47 kali systemd[1]: user.slice: Unit now frozen.
+Jun 11 13:10:47 kali systemd-sleep[127758]: Successfully froze unit 'user.slice'.
+Jun 11 13:10:47 kali systemd-sleep[127758]: Performing sleep operation 'hybrid-sleep'...
+Jun 11 13:10:47 kali kernel: PM: hibernation: hibernation entry
+Jun 11 13:10:47 kali wpa_supplicant[856]: wlan0: CTRL-EVENT-DSCP-POLICY clear_all
+Jun 11 13:10:47 kali wpa_supplicant[856]: wlan0: CTRL-EVENT-DSCP-POLICY clear_all
+Jun 11 13:10:47 kali wpa_supplicant[856]: nl80211: deinit ifname=wlan0 disabled_11b_rates=0
+Jun 11 13:29:29 kali kernel: Filesystems sync: 0.002 seconds
+Jun 11 13:29:29 kali kernel: Freezing user space processes
+Jun 11 13:29:29 kali kernel: Freezing user space processes completed (elapsed 0.001 seconds)
+Jun 11 13:29:29 kali kernel: OOM killer disabled.
+Jun 11 13:29:29 kali kernel: PM: hibernation: Marking nosave pages: [mem 0x00000000-0x00000fff]
+Jun 11 13:29:29 kali kernel: PM: hibernation: Marking nosave pages: [mem 0x0009e000-0x0009efff]
+Jun 11 13:29:29 kali kernel: PM: hibernation: Marking nosave pages: [mem 0x000a0000-0x000fffff]
+Jun 11 13:29:29 kali kernel: PM: hibernation: Marking nosave pages: [mem 0x5b8dd000-0x5b8defff]
+Jun 11 13:29:29 kali kernel: PM: hibernation: Marking nosave pages: [mem 0x628ea000-0x62972fff]
+Jun 11 13:29:29 kali kernel: PM: hibernation: Marking nosave pages: [mem 0x698df000-0x78cfefff]
+Jun 11 13:29:29 kali kernel: PM: hibernation: Marking nosave pages: [mem 0x78d00000-0xffffffff]
+Jun 11 13:29:29 kali kernel: PM: hibernation: Basic memory bitmaps created
+Jun 11 13:29:29 kali kernel: PM: hibernation: Preallocating image memory
+Jun 11 13:29:29 kali kernel: PM: hibernation: Allocated 1310947 pages for snapshot
+Jun 11 13:29:29 kali kernel: PM: hibernation: Allocated 5243788 kbytes in 0.61 seconds (8596.37 MB/s)
+Jun 11 13:29:29 kali kernel: Freezing remaining freezable tasks
+Jun 11 13:29:29 kali kernel: Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+Jun 11 13:29:29 kali kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Jun 11 13:29:29 kali kernel: ACPI: EC: interrupt blocked
+Jun 11 13:29:29 kali kernel: Disabling non-boot CPUs ...
+Jun 11 13:29:29 kali kernel: smpboot: CPU 7 is now offline
+Jun 11 13:29:29 kali kernel: smpboot: CPU 6 is now offline
+Jun 11 13:29:29 kali kernel: smpboot: CPU 5 is now offline
+Jun 11 13:29:29 kali kernel: smpboot: CPU 4 is now offline
+Jun 11 13:29:29 kali kernel: smpboot: CPU 3 is now offline
+Jun 11 13:29:29 kali kernel: smpboot: CPU 2 is now offline
+Jun 11 13:29:29 kali kernel: smpboot: CPU 1 is now offline
+Jun 11 13:29:29 kali kernel: PM: hibernation: Creating image:
+Jun 11 13:29:29 kali kernel: PM: hibernation: Need to copy 1194681 pages
+Jun 11 13:29:29 kali kernel: PM: hibernation: Normal pages needed: 1194681 + 1024, available pages: 2904963
+Jun 11 13:29:29 kali kernel: PM: hibernation: Image created (1016967 pages copied, 177714 zero pages)
+Jun 11 13:29:29 kali kernel: Enabling non-boot CPUs ...
+Jun 11 13:29:29 kali kernel: smpboot: Booting Node 0 Processor 1 APIC 0x2
+Jun 11 13:29:29 kali kernel: CPU1 is up
+Jun 11 13:29:29 kali kernel: smpboot: Booting Node 0 Processor 2 APIC 0x4
+Jun 11 13:29:29 kali kernel: CPU2 is up
+Jun 11 13:29:29 kali kernel: smpboot: Booting Node 0 Processor 3 APIC 0x6
+Jun 11 13:29:29 kali kernel: CPU3 is up
+Jun 11 13:29:29 kali kernel: smpboot: Booting Node 0 Processor 4 APIC 0x1
+Jun 11 13:29:29 kali kernel: CPU4 is up
+Jun 11 13:29:29 kali kernel: smpboot: Booting Node 0 Processor 5 APIC 0x3
+Jun 11 13:29:29 kali kernel: CPU5 is up
+Jun 11 13:29:29 kali kernel: smpboot: Booting Node 0 Processor 6 APIC 0x5
+Jun 11 13:29:29 kali kernel: CPU6 is up
+Jun 11 13:29:29 kali kernel: smpboot: Booting Node 0 Processor 7 APIC 0x7
+Jun 11 13:29:29 kali kernel: CPU7 is up
+Jun 11 13:29:29 kali kernel: ACPI: EC: interrupt unblocked
+Jun 11 13:29:29 kali kernel: nvme nvme0: 8/0/0 default/read/poll queues
+Jun 11 13:29:29 kali kernel: ata1: SATA link down (SStatus 4 SControl 300)
+Jun 11 13:29:29 kali kernel: mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [i915])
+Jun 11 13:29:29 kali kernel: PM: Using 3 thread(s) for lzo compression
+Jun 11 13:29:29 kali kernel: PM: Compressing and saving image data (1019301 pages)...
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:   0%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:  10%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:  20%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:  30%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:  40%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:  50%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:  60%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:  70%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:  80%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress:  90%
+Jun 11 13:29:29 kali kernel: PM: Image saving progress: 100%
+Jun 11 13:29:29 kali kernel: PM: hibernation: Wrote 4077204 kbytes in 3.42 seconds (1192.16 MB/s)
+Jun 11 13:29:29 kali kernel: PM: Image size after compression: 1384681 kbytes
+Jun 11 13:29:29 kali kernel: PM: Image saving done
+Jun 11 13:29:29 kali kernel: PM: S|
+Jun 11 13:29:29 kali kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Jun 11 13:29:29 kali kernel: e1000e: EEE TX LPI TIMER: 00000011
+Jun 11 13:29:29 kali kernel: intel_pch_thermal 0000:00:12.0: CPU-PCH is cool [47C]
+Jun 11 13:29:29 kali kernel: ACPI: EC: interrupt blocked
+Jun 11 13:29:29 kali kernel: ACPI: EC: interrupt unblocked
+Jun 11 13:29:29 kali kernel: nvme nvme0: 8/0/0 default/read/poll queues
+Jun 11 13:29:29 kali kernel: ata1: SATA link down (SStatus 4 SControl 300)
+Jun 11 13:29:29 kali kernel: mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [i915])
+Jun 11 13:29:29 kali kernel: PM: hibernation: Basic memory bitmaps freed
+Jun 11 13:29:29 kali kernel: OOM killer enabled.
+Jun 11 13:29:29 kali kernel: Restarting tasks: Starting
+Jun 11 13:29:29 kali kernel: Restarting tasks: Done
+Jun 11 13:29:29 kali kernel: efivarfs: resyncing variable state
+Jun 11 13:29:29 kali kernel: efivarfs: finished resyncing variable state
+Jun 11 13:29:29 kali systemd-sleep[127758]: System returned from sleep operation 'hybrid-sleep'.
+Jun 11 13:29:29 kali kernel: PM: hibernation: hibernation exit
+Jun 11 13:29:29 kali systemd[1]: user.slice: Unit now thawed.
+Jun 11 13:29:29 kali systemd[1]: user-1000.slice: Unit now thawed.
+Jun 11 13:29:29 kali systemd-sleep[127758]: Successfully thawed unit 'user.slice'.
+Jun 11 13:29:29 kali systemd[1]: user@1000.service: Unit now thawed.
+Jun 11 13:29:29 kali systemd[1]: session-2.scope: Unit now thawed.
+Jun 11 13:29:29 kali systemd[1]: systemd-hybrid-sleep.service: Deactivated successfully.
+Jun 11 13:29:29 kali systemd[1]: Finished systemd-hybrid-sleep.service - System Hybrid Suspend+Hibernate.
+Jun 11 13:29:29 kali systemd[1]: systemd-hybrid-sleep.service: Consumed 2.318s CPU time over 6.461s wall clock time, 7.7M memory peak.
+Jun 11 13:29:29 kali systemd[1]: Reached target hybrid-sleep.target - Hybrid Suspend+Hibernate.
+Jun 11 13:29:29 kali systemd[1]: Stopped target sleep.target - Sleep.
+Jun 11 13:29:29 kali systemd-logind[672]: Operation 'hybrid-sleep' finished.
+Jun 11 13:29:29 kali systemd[1]: Stopped target hybrid-sleep.target - Hybrid Suspend+Hibernate.
+Jun 11 13:29:29 kali NetworkManager[710]: <info>  [1781180969.8463] manager: sleep: wake requested (sleeping: yes  enabled: yes)
+Jun 11 13:29:29 kali NetworkManager[710]: <info>  [1781180969.8464] device (eth0): state change: unavailable -> unmanaged (reason 'unmanaged-nm-disabled', managed-type: 'full')
+Jun 11 13:29:29 kali ModemManager[752]: <msg> [sleep-monitor-systemd] system is resuming
+Jun 11 13:29:29 kali rtkit-daemon[960]: Resuming known real-time threads.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Successfully made thread 17734 of process 6492 owned by '1000' RT at priority 10.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Successfully made thread 6747 of process 6038 owned by '1000' RT at priority 10.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Successfully made thread 6220 of process 6038 owned by '1000' RT at priority 10.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Successfully made thread 1535 of process 1514 owned by '1000' RT at priority 20.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Successfully made thread 1514 of process 1514 owned by '1000' high priority at nice level -11.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Successfully made thread 1546 of process 1509 owned by '1000' RT at priority 20.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Successfully made thread 1509 of process 1509 owned by '1000' high priority at nice level -11.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Successfully made thread 1517 of process 1505 owned by '1000' RT at priority 20.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Successfully made thread 1505 of process 1505 owned by '1000' high priority at nice level -11.
+Jun 11 13:29:29 kali rtkit-daemon[960]: Resumed scheduling 9 threads.
+Jun 11 13:29:29 kali NetworkManager[710]: <info>  [1781180969.9250] device (eth0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Jun 11 13:29:29 kali kernel: e1000e 0000:00:1f.6 eth0: NIC Link is Down
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.1084] device (wlan0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.1500] device (wlan0): set-hw-addr: set MAC address to 0E:14:C0:7E:7F:E6 (scanning)
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.3419] device (p2p-dev-wlan0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Jun 11 13:29:30 kali NetworkManager[710]: <warn>  [1781180970.3420] device (p2p-dev-wlan0): error setting IPv4 forwarding to '1': Resource temporarily unavailable
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.3422] manager: NetworkManager state is now CONNECTED_LOCAL
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.3593] device (wlan0): supplicant interface state: internal-starting -> disconnected
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.3593] device (p2p-dev-wlan0): state change: unavailable -> unmanaged (reason 'unmanaged-link-not-init', managed-type: 'removed')
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.3596] Wi-Fi P2P device controlled by interface wlan0 created
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.3598] manager: (p2p-dev-wlan0): new 802.11 Wi-Fi P2P device (/org/freedesktop/NetworkManager/Devices/9)
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.3599] device (p2p-dev-wlan0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Jun 11 13:29:30 kali NetworkManager[710]: <warn>  [1781180970.3600] device (p2p-dev-wlan0): error setting IPv4 forwarding to '1': Resource temporarily unavailable
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.3602] device (wlan0): state change: unavailable -> disconnected (reason 'supplicant-available', managed-type: 'full')
+Jun 11 13:29:30 kali NetworkManager[710]: <info>  [1781180970.3605] device (p2p-dev-wlan0): state change: unavailable -> disconnected (reason 'none', managed-type: 'full')
+Jun 11 13:29:31 kali ModemManager[752]: <wrn> [plugin-manager] task 4,wlan0: error when checking support with plugin 'Intel': (Intel) Missing port probe for port (net/wlan0)
+Jun 11 13:29:31 kali ModemManager[752]: <wrn> [plugin-manager] task 4,wlan0: error when checking support with plugin 'generic': (generic) Missing port probe for port (net/wlan0)
+Jun 11 13:29:33 kali wpa_supplicant[856]: wlan0: CTRL-EVENT-REGDOM-CHANGE init=DRIVER type=COUNTRY alpha2=NG
+Jun 11 13:29:33 kali ModemManager[752]: <msg> [base-manager] couldn't check support for device '/sys/devices/pci0000:00/0000:00:14.3': not supported by any plugin
+Jun 11 13:29:33 kali ModemManager[752]: <msg> [base-manager] couldn't check support for device '/sys/devices/pci0000:00/0000:00:1f.6': not supported by any plugin
+Jun 11 13:29:36 kali xfce4-screensaver-dialog[127863]: gkr-pam: unlocked login keyring
+Jun 11 13:29:36 kali xfce4-screensaver-dialog[128078]: pam_unix(xfce4-screensaver:account): setuid failed: Operation not permitted
+Jun 11 13:35:01 kali CRON[130879]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 13:35:01 kali CRON[130881]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 13:35:01 kali CRON[130879]: pam_unix(cron:session): session closed for user root
+Jun 11 13:36:20 kali NetworkManager[710]: <info>  [1781181380.2086] device (wlan0): set-hw-addr: set MAC address to 1E:F9:EB:E7:77:83 (scanning)
+Jun 11 13:36:20 kali NetworkManager[710]: <info>  [1781181380.2157] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 13:36:20 kali NetworkManager[710]: <info>  [1781181380.2159] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 13:39:01 kali CRON[132947]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 13:39:01 kali CRON[132956]: (root) CMD (  [ -x /usr/lib/php/sessionclean ] && if [ ! -d /run/systemd/system ]; then /usr/lib/php/sessionclean; fi)
+Jun 11 13:39:01 kali CRON[132947]: pam_unix(cron:session): session closed for user root
+Jun 11 13:39:01 kali systemd[1]: Starting phpsessionclean.service - Clean php session files...
+Jun 11 13:39:01 kali systemd[1]: phpsessionclean.service: Deactivated successfully.
+Jun 11 13:39:01 kali systemd[1]: Finished phpsessionclean.service - Clean php session files.
+Jun 11 13:43:12 kali NetworkManager[710]: <info>  [1781181792.2206] device (wlan0): set-hw-addr: set MAC address to FA:FB:85:AF:80:76 (scanning)
+Jun 11 13:43:12 kali NetworkManager[710]: <info>  [1781181792.2268] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 13:43:12 kali NetworkManager[710]: <info>  [1781181792.2269] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 13:43:12 kali NetworkManager[710]: <info>  [1781181792.2281] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 13:43:12 kali NetworkManager[710]: <info>  [1781181792.2282] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
+Jun 11 13:45:01 kali CRON[136786]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 13:45:01 kali CRON[136788]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 13:45:01 kali CRON[136786]: pam_unix(cron:session): session closed for user root
+Jun 11 13:50:04 kali NetworkManager[710]: <info>  [1781182204.3146] device (wlan0): set-hw-addr: set MAC address to CA:A3:4B:BC:99:5B (scanning)
+Jun 11 13:50:04 kali NetworkManager[710]: <info>  [1781182204.3320] device (wlan0): supplicant interface state: inactive -> disconnected
+Jun 11 13:50:04 kali NetworkManager[710]: <info>  [1781182204.3321] device (p2p-dev-wlan0): supplicant management interface state: inactive -> disconnected
+Jun 11 13:50:04 kali NetworkManager[710]: <info>  [1781182204.3374] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 13:50:04 kali NetworkManager[710]: <info>  [1781182204.3375] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 13:55:01 kali CRON[141850]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 13:55:01 kali CRON[141852]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 13:55:01 kali CRON[141850]: pam_unix(cron:session): session closed for user root
+Jun 11 13:56:57 kali NetworkManager[710]: <info>  [1781182617.2631] device (wlan0): set-hw-addr: set MAC address to A6:50:D7:C4:82:65 (scanning)
+Jun 11 13:56:57 kali NetworkManager[710]: <info>  [1781182617.2808] device (wlan0): supplicant interface state: inactive -> disconnected
+Jun 11 13:56:57 kali NetworkManager[710]: <info>  [1781182617.2809] device (p2p-dev-wlan0): supplicant management interface state: inactive -> disconnected
+Jun 11 13:56:57 kali NetworkManager[710]: <info>  [1781182617.2865] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 13:56:57 kali NetworkManager[710]: <info>  [1781182617.2866] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 14:03:49 kali NetworkManager[710]: <info>  [1781183029.3127] device (wlan0): set-hw-addr: set MAC address to 52:61:60:FB:C6:FB (scanning)
+Jun 11 14:03:49 kali NetworkManager[710]: <info>  [1781183029.3196] device (wlan0): supplicant interface state: inactive -> interface_disabled
+Jun 11 14:03:49 kali NetworkManager[710]: <info>  [1781183029.3197] device (p2p-dev-wlan0): supplicant management interface state: inactive -> interface_disabled
+Jun 11 14:03:49 kali NetworkManager[710]: <info>  [1781183029.3209] device (wlan0): supplicant interface state: interface_disabled -> inactive
+Jun 11 14:03:49 kali NetworkManager[710]: <info>  [1781183029.3210] device (p2p-dev-wlan0): supplicant management interface state: interface_disabled -> inactive
